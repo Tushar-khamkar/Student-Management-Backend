@@ -18,6 +18,7 @@ public class StudentService {
 
     // Create Student
     public Student addStudent(Student student) {
+        student.setId(null);
         return studentRepository.save(student);
     }
 
