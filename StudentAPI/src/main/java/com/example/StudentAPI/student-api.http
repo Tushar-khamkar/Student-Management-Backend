@@ -1,1 +1,12 @@
-GET http://localhost:8080/api/students
+
+### Create Student
+
+POST http://localhost:8080/api/students
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Tushar",
+  "age": 18,
+  "marks": 91.0
+}
