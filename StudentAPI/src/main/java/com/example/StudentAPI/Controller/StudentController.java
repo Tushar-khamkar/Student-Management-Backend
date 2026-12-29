@@ -9,7 +9,7 @@ import org.springframework.http.ResponseEntity;
 
 import java.util.List;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://student-management-system-production-eabe5d7d.up.railway.app")
 @RestController
 @RequestMapping("/api/students")
 public class StudentController {
