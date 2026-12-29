@@ -11,7 +11,7 @@ import java.util.List;
 
 @CrossOrigin(origins = {
         "http://localhost:5173",
-        "https://student-management-system-production-eabe5d7d.up.railway.app"
+        "https://student-management-system-omega-lovat.vercel.app"
 })
 @RestController
 @RequestMapping("/api/students")
